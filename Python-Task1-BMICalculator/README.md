@@ -6,4 +6,4 @@ Features:
     3. After the body mass index is calculated, the body mass index is categorised into four categories, namely, underweight (< 18.5), normal (< 25), overweight (< 30) and anything above 30 as obese. 
     4. No negative/null values for bodyweight and height are accepted in this code and the code rejects non-numeric input.
 How to run it:
-    Enter "python3 bmi_calculator.py" in the terminal and run it.
+    Enter "Manav Parmar_Task1.py" in the terminal and run it.
